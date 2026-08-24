@@ -1,0 +1,50 @@
+[
+  {
+    "policy": "Simple_Baseline",
+    "case_recovery_rate": 72.33,
+    "revenue_recovery_rate": 71.71,
+    "gross_recovered": 2785377,
+    "operational_cost": 63011,
+    "net_recovered": 2722365
+  },
+  {
+    "policy": "Strong_Heuristic",
+    "case_recovery_rate": 72.27,
+    "revenue_recovery_rate": 70.99,
+    "gross_recovered": 2756727,
+    "operational_cost": 68421,
+    "net_recovered": 2688306
+  },
+  {
+    "policy": "Logistic_Regression",
+    "case_recovery_rate": 71.82,
+    "revenue_recovery_rate": 69.14,
+    "gross_recovered": 2684615,
+    "operational_cost": 56341,
+    "net_recovered": 2628274
+  },
+  {
+    "policy": "XGBoost",
+    "case_recovery_rate": 72.03,
+    "revenue_recovery_rate": 70.37,
+    "gross_recovered": 2732913,
+    "operational_cost": 54566,
+    "net_recovered": 2678347
+  },
+  {
+    "policy": "Myopic_Oracle",
+    "case_recovery_rate": 72.49,
+    "revenue_recovery_rate": 69.61,
+    "gross_recovered": 2702192,
+    "operational_cost": 48150,
+    "net_recovered": 2654042
+  },
+  {
+    "policy": "Sequential_Oracle",
+    "case_recovery_rate": 73.65,
+    "revenue_recovery_rate": 73.48,
+    "gross_recovered": 2854130,
+    "operational_cost": 40813,
+    "net_recovered": 2813318
+  }
+]
