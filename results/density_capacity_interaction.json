@@ -1,0 +1,96 @@
+{
+  "grid_results": {
+    "N=100_d=3": {
+      "n_cases": 100,
+      "depth": 3,
+      "email_recall": 0.0,
+      "email_to_retry": 99.36305732484077,
+      "er_rank_acc": 41.84173669467787,
+      "oracle_agree": 35.14285714285714,
+      "mean_regret": 25.76016462611432
+    },
+    "N=100_d=4": {
+      "n_cases": 100,
+      "depth": 4,
+      "email_recall": 0.0,
+      "email_to_retry": 99.36305732484077,
+      "er_rank_acc": 52.871148459383754,
+      "oracle_agree": 35.14285714285714,
+      "mean_regret": 25.76016462611432
+    },
+    "N=200_d=3": {
+      "n_cases": 200,
+      "depth": 3,
+      "email_recall": 0.0,
+      "email_to_retry": 99.36305732484077,
+      "er_rank_acc": 61.51960784313726,
+      "oracle_agree": 34.62857142857143,
+      "mean_regret": 18.333072939927263
+    },
+    "N=200_d=4": {
+      "n_cases": 200,
+      "depth": 4,
+      "email_recall": 0.0,
+      "email_to_retry": 99.36305732484077,
+      "er_rank_acc": 56.51260504201681,
+      "oracle_agree": 34.65714285714286,
+      "mean_regret": 22.60975761263529
+    },
+    "N=400_d=3": {
+      "n_cases": 400,
+      "depth": 3,
+      "email_recall": 0.0,
+      "email_to_retry": 99.36305732484077,
+      "er_rank_acc": 55.77731092436975,
+      "oracle_agree": 35.02857142857143,
+      "mean_regret": 28.119490691485748
+    },
+    "N=400_d=4": {
+      "n_cases": 400,
+      "depth": 4,
+      "email_recall": 0.0,
+      "email_to_retry": 99.36305732484077,
+      "er_rank_acc": 61.97478991596639,
+      "oracle_agree": 33.800000000000004,
+      "mean_regret": 27.51142765588437
+    }
+  },
+  "value_capture": {
+    "Low (< \u20b91,500)": {
+      "n_states": 347,
+      "debt": 351153.0,
+      "oracle_incr": 533.9973950000053,
+      "xgb_lost": 533.9973950000053,
+      "evc": 99.81727127327449
+    },
+    "Mid (\u20b91,500 - \u20b95,000)": {
+      "n_states": 55,
+      "debt": 206945.0,
+      "oracle_incr": 109.23798499999685,
+      "xgb_lost": 109.23798499999685,
+      "evc": 99.9376396300266
+    },
+    "High (\u20b95,000 - \u20b910,000)": {
+      "n_states": 30,
+      "debt": 299970.0,
+      "oracle_incr": 677.8571902400108,
+      "xgb_lost": 963.9446224000094,
+      "evc": 99.64602410306739
+    },
+    "Enterprise (\u20b910,000 - \u20b925,000)": {
+      "n_states": 27,
+      "debt": 674973.0,
+      "oracle_incr": 1865.3468806400197,
+      "xgb_lost": 2573.0519128000233,
+      "evc": 99.58762987089756
+    },
+    "Top Tier (> \u20b925,000)": {
+      "n_states": 12,
+      "debt": 599988.0,
+      "oracle_incr": 1997.278653439993,
+      "xgb_lost": 3407.679685599971,
+      "evc": 99.37787911839094
+    }
+  },
+  "total_evc": 99.6030274873464
+}

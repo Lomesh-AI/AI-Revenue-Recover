@@ -1,0 +1,71 @@
+{
+  "dataset_hashes": {
+    "seed_42": "c43a75049440cc35",
+    "seed_43": "3cc7da64fe8abf7b",
+    "seed_44": "8c696e42881ebb6d"
+  },
+  "validation_hash": "ac18c85ab7118416",
+  "evaluation_hash": "73e3c59c3cf5e4e3",
+  "multi_seed_depth_sweep": {
+    "Depth 2": {
+      "depth": 2,
+      "email_recall_mean": 0.0,
+      "email_recall_std": 0.0,
+      "email_to_retry_mean": 98.99438727782974,
+      "er_rank_acc_mean": 54.552393674116836,
+      "oracle_agree_mean": 35.43349206349206,
+      "mean_regret_mean": 30.68990587098717,
+      "mean_regret_std": 4.848044202590866
+    },
+    "Depth 3": {
+      "depth": 3,
+      "email_recall_mean": 0.0,
+      "email_recall_std": 0.0,
+      "email_to_retry_mean": 98.99438727782974,
+      "er_rank_acc_mean": 63.724566467094434,
+      "oracle_agree_mean": 35.75968253968254,
+      "mean_regret_mean": 21.97766800870289,
+      "mean_regret_std": 1.5124027126565787
+    },
+    "Depth 4": {
+      "depth": 4,
+      "email_recall_mean": 8.152738800540485,
+      "email_recall_std": 11.526957785160812,
+      "email_to_retry_mean": 90.84164847728925,
+      "er_rank_acc_mean": 66.13811829624153,
+      "oracle_agree_mean": 54.079682539682544,
+      "mean_regret_mean": 16.78057363484296,
+      "mean_regret_std": 3.4320381283047108
+    },
+    "Depth 5": {
+      "depth": 5,
+      "email_recall_mean": 17.316287288223677,
+      "email_recall_std": 24.466879684890156,
+      "email_to_retry_mean": 81.65471364723003,
+      "er_rank_acc_mean": 67.973626251302,
+      "oracle_agree_mean": 50.24000000000001,
+      "mean_regret_mean": 23.964909278011458,
+      "mean_regret_std": 3.282845404673039
+    },
+    "Depth 6": {
+      "depth": 6,
+      "email_recall_mean": 22.449589439767177,
+      "email_recall_std": 15.949582763343402,
+      "email_to_retry_mean": 76.29404427814157,
+      "er_rank_acc_mean": 68.99712965834188,
+      "oracle_agree_mean": 59.52238095238095,
+      "mean_regret_mean": 21.14831895779903,
+      "mean_regret_std": 3.529884936355732
+    }
+  },
+  "margin_under_5k": {
+    "median": 1.3500000000003638,
+    "p95": 2.965995000000021,
+    "pct_lt5": 100.0
+  },
+  "margin_over_5k": {
+    "median": 1.3500000000058208,
+    "p95": 574.779228533338,
+    "pct_lt5": 66.66666666666666
+  }
+}
