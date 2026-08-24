@@ -1,0 +1,8 @@
+policy,case_recovery_rate,revenue_recovery_rate,gross_recovered,operational_cost,net_recovered,mean_sequential_regret,sequential_oracle_agreement
+Simple_Baseline,72.33,71.71,2785377,63011,2722365,33.14,24.44
+Strong_Heuristic,72.27,70.99,2756727,68421,2688306,59.29,24.87
+Logistic_Regression,71.82,69.14,2684615,56341,2628274,83.47,43.71
+XGBoost_Myopic,72.03,70.37,2732913,54566,2678347,64.67,37.23
+Myopic_Oracle,72.49,69.61,2702192,48150,2654042,66.57,78.65
+Sequential_Oracle,73.65,73.48,2854130,40813,2813318,0.00,100.00
+Learned_Sequential_XGB,73.52,73.10,2839031,40557,2798474,10.59,61.53

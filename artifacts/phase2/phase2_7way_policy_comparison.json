@@ -1,0 +1,72 @@
+[
+  {
+    "policy": "Simple_Baseline",
+    "case_recovery_rate": 72.32666666666667,
+    "revenue_recovery_rate": 71.71470505300364,
+    "gross_recovered": 2785376.7333333334,
+    "operational_cost": 63011.333333333336,
+    "net_recovered": 2722365.4,
+    "mean_sequential_regret": 33.140849684581646,
+    "sequential_oracle_agreement": 24.44480441447815
+  },
+  {
+    "policy": "Strong_Heuristic",
+    "case_recovery_rate": 72.27333333333333,
+    "revenue_recovery_rate": 70.98911722217498,
+    "gross_recovered": 2756727.2666666666,
+    "operational_cost": 68421.23333333334,
+    "net_recovered": 2688306.033333333,
+    "mean_sequential_regret": 59.28622863112246,
+    "sequential_oracle_agreement": 24.873852963844904
+  },
+  {
+    "policy": "Logistic_Regression",
+    "case_recovery_rate": 71.82333333333332,
+    "revenue_recovery_rate": 69.14243696514394,
+    "gross_recovered": 2684615.1,
+    "operational_cost": 56341.1,
+    "net_recovered": 2628274.0,
+    "mean_sequential_regret": 83.47241959307358,
+    "sequential_oracle_agreement": 43.714818269924926
+  },
+  {
+    "policy": "XGBoost_Myopic",
+    "case_recovery_rate": 72.02666666666667,
+    "revenue_recovery_rate": 70.37228398579309,
+    "gross_recovered": 2732913.066666667,
+    "operational_cost": 54566.03333333333,
+    "net_recovered": 2678347.033333333,
+    "mean_sequential_regret": 64.66841306094196,
+    "sequential_oracle_agreement": 37.22907214653662
+  },
+  {
+    "policy": "Myopic_Oracle",
+    "case_recovery_rate": 72.49,
+    "revenue_recovery_rate": 69.61058923265446,
+    "gross_recovered": 2702191.7666666666,
+    "operational_cost": 48149.933333333334,
+    "net_recovered": 2654041.8333333335,
+    "mean_sequential_regret": 66.56757086657325,
+    "sequential_oracle_agreement": 78.6489226320194
+  },
+  {
+    "policy": "Sequential_Oracle",
+    "case_recovery_rate": 73.64666666666669,
+    "revenue_recovery_rate": 73.48439326089601,
+    "gross_recovered": 2854130.2,
+    "operational_cost": 40812.666666666664,
+    "net_recovered": 2813317.533333333,
+    "mean_sequential_regret": 0.0,
+    "sequential_oracle_agreement": 100.0
+  },
+  {
+    "policy": "Learned_Sequential_XGB",
+    "case_recovery_rate": 73.52333333333333,
+    "revenue_recovery_rate": 73.10094266813238,
+    "gross_recovered": 2839031.433333333,
+    "operational_cost": 40557.4,
+    "net_recovered": 2798474.033333333,
+    "mean_sequential_regret": 10.58805931862853,
+    "sequential_oracle_agreement": 61.525822019773386
+  }
+]
