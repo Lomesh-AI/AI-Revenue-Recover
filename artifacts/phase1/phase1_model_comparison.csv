@@ -1,0 +1,6 @@
+policy,case_recovery_rate,revenue_recovery_rate,gross_recovered,operational_cost,net_recovered,mean_policy_regret,myopic_oracle_agreement,human_escalations,contacts,retries
+Simple_Baseline,72.33,71.71,2785377,63011,2722365,145.00,42.79,136.9,1329.3,1115.9
+Strong_Heuristic,72.27,70.99,2756727,68421,2688306,73.00,43.47,150.9,1285.5,1095.4
+Logistic_Regression,71.82,69.14,2684615,56341,2628274,19.00,62.89,121.1,1306.1,1116.0
+XGBoost,72.03,70.37,2732913,54566,2678347,38.00,56.94,115.7,1282.3,1173.9
+Myopic_Oracle,72.49,69.61,2702192,48150,2654042,0.00,100.00,101.7,1362.5,1112.5
