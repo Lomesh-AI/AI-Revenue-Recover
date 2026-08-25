@@ -5,158 +5,278 @@
       "depth": 3,
       "email_recall_mean": 0.0,
       "email_recall_std": 0.0,
-      "email_to_retry_mean": 99.2289899768697,
-      "er_rank_acc_mean": 54.24939467312349,
-      "oracle_agree_mean": 36.62380952380953,
-      "mean_regret_mean": 32.934196592532395
+      "email_to_retry_mean": 97.18530101641907,
+      "er_rank_acc_mean": 55.81284883030519,
+      "oracle_agree_mean": 42.65714285714286,
+      "mean_regret_mean": 24.772535992653783
     },
     "N=100_d=4": {
       "n_cases": 100,
       "depth": 4,
-      "email_recall_mean": 10.601387818041633,
-      "email_recall_std": 10.601387818041633,
-      "email_to_retry_mean": 88.62760215882807,
-      "er_rank_acc_mean": 56.88256658595642,
-      "oracle_agree_mean": 37.96666666666667,
-      "mean_regret_mean": 29.158607517642242
+      "email_recall_mean": 6.802189210320563,
+      "email_recall_std": 9.619748235063273,
+      "email_to_retry_mean": 91.0086004691165,
+      "er_rank_acc_mean": 54.30075604639196,
+      "oracle_agree_mean": 36.680952380952384,
+      "mean_regret_mean": 30.883626661586003
     },
     "N=100_d=5": {
       "n_cases": 100,
       "depth": 5,
-      "email_recall_mean": 6.939090208172706,
-      "email_recall_std": 6.939090208172706,
-      "email_to_retry_mean": 87.23978411719352,
-      "er_rank_acc_mean": 62.76029055690073,
-      "oracle_agree_mean": 39.409523809523805,
-      "mean_regret_mean": 28.264942082910736
+      "email_recall_mean": 11.793067500651551,
+      "email_recall_std": 9.237453983681707,
+      "email_to_retry_mean": 80.80531665363566,
+      "er_rank_acc_mean": 64.71123777856945,
+      "oracle_agree_mean": 41.33174603174603,
+      "mean_regret_mean": 28.811578537596315
+    },
+    "N=100_d=6": {
+      "n_cases": 100,
+      "depth": 6,
+      "email_recall_mean": 16.523325514725045,
+      "email_recall_std": 12.03940154590572,
+      "email_to_retry_mean": 74.79801928590045,
+      "er_rank_acc_mean": 66.2965601868345,
+      "oracle_agree_mean": 50.96349206349206,
+      "mean_regret_mean": 19.53513203527695
     },
     "N=200_d=3": {
       "n_cases": 200,
       "depth": 3,
       "email_recall_mean": 0.0,
       "email_recall_std": 0.0,
-      "email_to_retry_mean": 99.2289899768697,
-      "er_rank_acc_mean": 58.81961259079903,
-      "oracle_agree_mean": 36.46666666666667,
-      "mean_regret_mean": 23.772383220694515
+      "email_to_retry_mean": 99.21813917122752,
+      "er_rank_acc_mean": 57.784111150694685,
+      "oracle_agree_mean": 38.62698412698413,
+      "mean_regret_mean": 28.11060787117923
     },
     "N=200_d=4": {
       "n_cases": 200,
       "depth": 4,
       "email_recall_mean": 0.0,
       "email_recall_std": 0.0,
-      "email_to_retry_mean": 99.2289899768697,
-      "er_rank_acc_mean": 58.5593220338983,
-      "oracle_agree_mean": 40.147619047619045,
-      "mean_regret_mean": 27.03069465265298
+      "email_to_retry_mean": 99.21813917122752,
+      "er_rank_acc_mean": 59.77714444048609,
+      "oracle_agree_mean": 41.387301587301586,
+      "mean_regret_mean": 28.039273098758486
     },
     "N=200_d=5": {
       "n_cases": 200,
       "depth": 5,
-      "email_recall_mean": 0.0,
-      "email_recall_std": 0.0,
-      "email_to_retry_mean": 98.53508095605244,
-      "er_rank_acc_mean": 60.38135593220339,
-      "oracle_agree_mean": 39.03333333333333,
-      "mean_regret_mean": 26.507025577540503
+      "email_recall_mean": 3.1535053427156634,
+      "email_recall_std": 4.40455977466732,
+      "email_to_retry_mean": 89.18425853531404,
+      "er_rank_acc_mean": 63.35154178046946,
+      "oracle_agree_mean": 43.53174603174603,
+      "mean_regret_mean": 27.81820583912126
+    },
+    "N=200_d=6": {
+      "n_cases": 200,
+      "depth": 6,
+      "email_recall_mean": 23.051863434975242,
+      "email_recall_std": 7.620391592167227,
+      "email_to_retry_mean": 75.00651550690644,
+      "er_rank_acc_mean": 70.05700035625222,
+      "oracle_agree_mean": 46.612698412698414,
+      "mean_regret_mean": 28.672257936627968
     },
     "N=400_d=3": {
       "n_cases": 400,
       "depth": 3,
-      "email_recall_mean": 28.218966846569003,
-      "email_recall_std": 28.218966846569003,
-      "email_to_retry_mean": 71.0100231303007,
-      "er_rank_acc_mean": 70.44794188861985,
-      "oracle_agree_mean": 40.86666666666666,
-      "mean_regret_mean": 18.790710598310362
+      "email_recall_mean": 18.373729476153244,
+      "email_recall_std": 25.98437741655022,
+      "email_to_retry_mean": 80.84440969507428,
+      "er_rank_acc_mean": 62.45101531884574,
+      "oracle_agree_mean": 41.526984126984125,
+      "mean_regret_mean": 23.275360583290517
     },
     "N=400_d=4": {
       "n_cases": 400,
       "depth": 4,
-      "email_recall_mean": 0.0,
-      "email_recall_std": 0.0,
-      "email_to_retry_mean": 99.2289899768697,
-      "er_rank_acc_mean": 68.31719128329297,
-      "oracle_agree_mean": 40.076190476190476,
-      "mean_regret_mean": 23.454005585292947
+      "email_recall_mean": 24.941360437842064,
+      "email_recall_std": 35.272410195232005,
+      "email_to_retry_mean": 74.27677873338546,
+      "er_rank_acc_mean": 71.43648814471757,
+      "oracle_agree_mean": 52.55396825396824,
+      "mean_regret_mean": 23.23463918971564
     },
     "N=400_d=5": {
       "n_cases": 400,
       "depth": 5,
+      "email_recall_mean": 21.55329684649466,
+      "email_recall_std": 30.48096471416601,
+      "email_to_retry_mean": 77.16966379984363,
+      "er_rank_acc_mean": 62.95174761508927,
+      "oracle_agree_mean": 52.03968253968254,
+      "mean_regret_mean": 26.16152967131754
+    },
+    "N=400_d=6": {
+      "n_cases": 400,
+      "depth": 6,
+      "email_recall_mean": 43.65389627313005,
+      "email_recall_std": 1.5395358347232404,
+      "email_to_retry_mean": 50.76882981495961,
+      "er_rank_acc_mean": 63.24664529153307,
+      "oracle_agree_mean": 51.12222222222221,
+      "mean_regret_mean": 32.14238402790724
+    },
+    "N=600_d=3": {
+      "n_cases": 600,
+      "depth": 3,
       "email_recall_mean": 0.0,
       "email_recall_std": 0.0,
-      "email_to_retry_mean": 96.60755589822668,
-      "er_rank_acc_mean": 67.56053268765133,
-      "oracle_agree_mean": 45.233333333333334,
-      "mean_regret_mean": 28.07308711456917
+      "email_to_retry_mean": 99.21813917122752,
+      "er_rank_acc_mean": 65.4138463365396,
+      "oracle_agree_mean": 44.17142857142857,
+      "mean_regret_mean": 17.916211884510165
+    },
+    "N=600_d=4": {
+      "n_cases": 600,
+      "depth": 4,
+      "email_recall_mean": 38.03752931978108,
+      "email_recall_std": 30.883453251610675,
+      "email_to_retry_mean": 61.14151681000781,
+      "er_rank_acc_mean": 70.03720856588687,
+      "oracle_agree_mean": 48.76190476190476,
+      "mean_regret_mean": 23.36551703420012
+    },
+    "N=600_d=5": {
+      "n_cases": 600,
+      "depth": 5,
+      "email_recall_mean": 25.293197810789678,
+      "email_recall_std": 35.76998337980424,
+      "email_to_retry_mean": 62.90070367474589,
+      "er_rank_acc_mean": 73.65712702371056,
+      "oracle_agree_mean": 54.53492063492064,
+      "mean_regret_mean": 22.741566526033278
+    },
+    "N=600_d=6": {
+      "n_cases": 600,
+      "depth": 6,
+      "email_recall_mean": 35.079489184258534,
+      "email_recall_std": 15.241485091497376,
+      "email_to_retry_mean": 63.94318477977587,
+      "er_rank_acc_mean": 66.90614733008748,
+      "oracle_agree_mean": 49.37301587301587,
+      "mean_regret_mean": 32.857990165328495
     },
     "N=800_d=3": {
       "n_cases": 800,
       "depth": 3,
       "email_recall_mean": 0.0,
       "email_recall_std": 0.0,
-      "email_to_retry_mean": 99.2289899768697,
-      "er_rank_acc_mean": 60.13317191283293,
-      "oracle_agree_mean": 37.48095238095238,
-      "mean_regret_mean": 20.37028861584719
+      "email_to_retry_mean": 99.21813917122752,
+      "er_rank_acc_mean": 62.37184815738433,
+      "oracle_agree_mean": 40.98571428571429,
+      "mean_regret_mean": 18.894298067255605
     },
     "N=800_d=4": {
       "n_cases": 800,
       "depth": 4,
-      "email_recall_mean": 0.0,
-      "email_recall_std": 0.0,
-      "email_to_retry_mean": 99.2289899768697,
-      "er_rank_acc_mean": 66.79176755447942,
-      "oracle_agree_mean": 41.957142857142856,
-      "mean_regret_mean": 22.85283145277173
+      "email_recall_mean": 12.666145426114154,
+      "email_recall_std": 17.91263464460058,
+      "email_to_retry_mean": 86.55199374511336,
+      "er_rank_acc_mean": 68.25792661204133,
+      "oracle_agree_mean": 47.14761904761905,
+      "mean_regret_mean": 23.80064179237824
     },
     "N=800_d=5": {
       "n_cases": 800,
       "depth": 5,
+      "email_recall_mean": 52.176179306750065,
+      "email_recall_std": 3.4887604036414603,
+      "email_to_retry_mean": 47.041959864477455,
+      "er_rank_acc_mean": 69.61366425206825,
+      "oracle_agree_mean": 53.87936507936508,
+      "mean_regret_mean": 22.09878682603066
+    },
+    "N=800_d=6": {
+      "n_cases": 800,
+      "depth": 6,
+      "email_recall_mean": 33.620015637216575,
+      "email_recall_std": 26.186229979596597,
+      "email_to_retry_mean": 64.94657284336722,
+      "er_rank_acc_mean": 67.06448165301033,
+      "oracle_agree_mean": 52.23968253968255,
+      "mean_regret_mean": 25.39991527248939
+    },
+    "N=1000_d=3": {
+      "n_cases": 1000,
+      "depth": 3,
       "email_recall_mean": 0.0,
       "email_recall_std": 0.0,
-      "email_to_retry_mean": 99.2289899768697,
-      "er_rank_acc_mean": 67.63317191283294,
-      "oracle_agree_mean": 46.05238095238095,
-      "mean_regret_mean": 22.576021680787385
+      "email_to_retry_mean": 99.21813917122752,
+      "er_rank_acc_mean": 58.243280687170966,
+      "oracle_agree_mean": 36.214285714285715,
+      "mean_regret_mean": 27.922185970505893
+    },
+    "N=1000_d=4": {
+      "n_cases": 1000,
+      "depth": 4,
+      "email_recall_mean": 10.763617409434454,
+      "email_recall_std": 15.222053720617366,
+      "email_to_retry_mean": 88.45452176179306,
+      "er_rank_acc_mean": 75.6580770296481,
+      "oracle_agree_mean": 49.419047619047625,
+      "mean_regret_mean": 14.585573498506738
+    },
+    "N=1000_d=5": {
+      "n_cases": 1000,
+      "depth": 5,
+      "email_recall_mean": 34.75371383893667,
+      "email_recall_std": 6.477895088531409,
+      "email_to_retry_mean": 63.52619233776388,
+      "er_rank_acc_mean": 66.6627083085936,
+      "oracle_agree_mean": 52.34285714285715,
+      "mean_regret_mean": 22.262744175105563
+    },
+    "N=1000_d=6": {
+      "n_cases": 1000,
+      "depth": 6,
+      "email_recall_mean": 55.31665363565285,
+      "email_recall_std": 11.9889292973575,
+      "email_to_retry_mean": 43.106593692989314,
+      "er_rank_acc_mean": 70.33210624233068,
+      "oracle_agree_mean": 53.27142857142857,
+      "mean_regret_mean": 25.0996430958677
     }
   },
   "value_capture": {
     "Low (< \u20b91,500)": {
-      "n_states": 838,
-      "debt": 832162.0,
-      "oracle_incr": 1333.6462733333478,
-      "xgb_lost": 1333.6462733333478,
-      "evc": 99.80651351814106
+      "n_states": 1642,
+      "debt": 1624358.0,
+      "oracle_incr": 2632.2353316666768,
+      "xgb_lost": 1907.2086350000104,
+      "evc": 99.85801853869258
     },
     "Mid (\u20b91,500 - \u20b95,000)": {
-      "n_states": 300,
-      "debt": 1115700.0,
-      "oracle_incr": 543.7561566666636,
-      "xgb_lost": 543.7561566666636,
-      "evc": 99.94190944681233
+      "n_states": 598,
+      "debt": 2227402.0,
+      "oracle_incr": 1039.568260952373,
+      "xgb_lost": 808.4677642856957,
+      "evc": 99.95687523253989
     },
     "High (\u20b95,000 - \u20b910,000)": {
-      "n_states": 69,
-      "debt": 689931.0,
-      "oracle_incr": 1586.21895506669,
-      "xgb_lost": 2198.1427024000186,
-      "evc": 99.64946162210693
+      "n_states": 141,
+      "debt": 1409859.0,
+      "oracle_incr": 3685.1807548533834,
+      "xgb_lost": 5052.07196560004,
+      "evc": 99.605356881729
     },
     "Enterprise (\u20b910,000 - \u20b925,000)": {
-      "n_states": 60,
-      "debt": 1499940.0,
-      "oracle_incr": 3936.112343000048,
-      "xgb_lost": 5705.374923400057,
-      "evc": 99.5870950528016
+      "n_states": 123,
+      "debt": 3074877.0,
+      "oracle_incr": 6870.6661346001165,
+      "xgb_lost": 9972.542432800146,
+      "evc": 99.64993607233467
     },
     "Top Tier (> \u20b925,000)": {
-      "n_states": 30,
-      "debt": 1499970.0,
-      "oracle_incr": 5047.756888226657,
-      "xgb_lost": 7566.109175999947,
-      "evc": 99.45123334585469
+      "n_states": 54,
+      "debt": 2699946.0,
+      "oracle_incr": 9484.700368513317,
+      "xgb_lost": 13552.698698199914,
+      "evc": 99.45524462534297
     }
   },
-  "total_evc": 99.65395284901912
+  "total_evc": 99.68181328152649
 }
