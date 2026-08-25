@@ -1,0 +1,250 @@
+{
+  "arithmetic_derivation_8_97": {
+    "imm_utility": 447.55,
+    "V_011": 936.246560512,
+    "fut_val_exact": 514.9356082816,
+    "V_010": 952.56245477888,
+    "fut_val_mistaken": 523.9093501283841,
+    "q_exact_dp": 962.4856082816,
+    "discrepancy": 8.97374184678415
+  },
+  "reward_decomposition_state_999": {
+    "bellman_target": 962.4856082816,
+    "mc_tot_net": 976.0283,
+    "mc_imm_rec": 437.8617,
+    "mc_imm_cost": 2.0,
+    "mc_fut_rec": 543.2562,
+    "mc_fut_cost": 3.0896
+  },
+  "unique_states_audit": [
+    {
+      "state_num": 1,
+      "amount": 499.0,
+      "category": "SOFT_DECLINE",
+      "pm": "DEBIT_CARD",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "bellman_q": 477.01806908160006,
+      "mc_mean": 484.1484,
+      "mc_se": 0.7303965810849375,
+      "ci_low": 482.7168227010735,
+      "ci_high": 485.57997729892645,
+      "abs_err": 7.13033091839992,
+      "rel_err": 1.4947716618215119,
+      "in_ci": false
+    },
+    {
+      "state_num": 2,
+      "amount": 499.0,
+      "category": "SOFT_DECLINE",
+      "pm": "DEBIT_CARD",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "bellman_q": 425.20028784,
+      "mc_mean": 432.6141,
+      "mc_se": 1.6678248295565121,
+      "ci_low": 429.34516333406924,
+      "ci_high": 435.8830366659308,
+      "abs_err": 7.41381216000002,
+      "rel_err": 1.743604689842023,
+      "in_ci": false
+    },
+    {
+      "state_num": 3,
+      "amount": 499.0,
+      "category": "SOFT_DECLINE",
+      "pm": "DEBIT_CARD",
+      "state": [
+        1,
+        0,
+        1
+      ],
+      "bellman_q": 425.20028784,
+      "mc_mean": 432.6141,
+      "mc_se": 1.6678248295565121,
+      "ci_low": 429.34516333406924,
+      "ci_high": 435.8830366659308,
+      "abs_err": 7.41381216000002,
+      "rel_err": 1.743604689842023,
+      "in_ci": false
+    },
+    {
+      "state_num": 4,
+      "amount": 499.0,
+      "category": "SOFT_DECLINE",
+      "pm": "DEBIT_CARD",
+      "state": [
+        2,
+        0,
+        0
+      ],
+      "bellman_q": 364.212092,
+      "mc_mean": 376.8682,
+      "mc_se": 2.158326671353998,
+      "ci_low": 372.63787972414616,
+      "ci_high": 381.09852027585384,
+      "abs_err": 12.656108000000017,
+      "rel_err": 3.474928009803699,
+      "in_ci": false
+    },
+    {
+      "state_num": 5,
+      "amount": 499.0,
+      "category": "SOFT_DECLINE",
+      "pm": "DEBIT_CARD",
+      "state": [
+        2,
+        0,
+        1
+      ],
+      "bellman_q": 364.212092,
+      "mc_mean": 376.8682,
+      "mc_se": 2.158326671353998,
+      "ci_low": 372.63787972414616,
+      "ci_high": 381.09852027585384,
+      "abs_err": 12.656108000000017,
+      "rel_err": 3.474928009803699,
+      "in_ci": false
+    },
+    {
+      "state_num": 6,
+      "amount": 999.0,
+      "category": "SOFT_DECLINE",
+      "pm": "ACH",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "bellman_q": 962.4856082816,
+      "mc_mean": 974.3984,
+      "mc_se": 1.421288483679293,
+      "ci_low": 971.6126745719886,
+      "ci_high": 977.1841254280115,
+      "abs_err": 11.912791718400058,
+      "rel_err": 1.237711152862731,
+      "in_ci": false
+    },
+    {
+      "state_num": 7,
+      "amount": 999.0,
+      "category": "SOFT_DECLINE",
+      "pm": "ACH",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "bellman_q": 864.64836784,
+      "mc_mean": 874.7141,
+      "mc_se": 3.2674300889319126,
+      "ci_low": 868.3099370256934,
+      "ci_high": 881.1182629743066,
+      "abs_err": 10.065732160000039,
+      "rel_err": 1.1641416944029512,
+      "in_ci": false
+    },
+    {
+      "state_num": 8,
+      "amount": 999.0,
+      "category": "SOFT_DECLINE",
+      "pm": "ACH",
+      "state": [
+        1,
+        0,
+        1
+      ],
+      "bellman_q": 864.64836784,
+      "mc_mean": 874.7141,
+      "mc_se": 3.2674300889319126,
+      "ci_low": 868.3099370256934,
+      "ci_high": 881.1182629743066,
+      "abs_err": 10.065732160000039,
+      "rel_err": 1.1641416944029512,
+      "in_ci": false
+    },
+    {
+      "state_num": 9,
+      "amount": 999.0,
+      "category": "SOFT_DECLINE",
+      "pm": "ACH",
+      "state": [
+        2,
+        0,
+        0
+      ],
+      "bellman_q": 747.7660920000001,
+      "mc_mean": 764.1182,
+      "mc_se": 4.247703396105963,
+      "ci_low": 755.7927013436323,
+      "ci_high": 772.4436986563677,
+      "abs_err": 16.35210799999993,
+      "rel_err": 2.1867945303943963,
+      "in_ci": false
+    },
+    {
+      "state_num": 10,
+      "amount": 999.0,
+      "category": "SOFT_DECLINE",
+      "pm": "ACH",
+      "state": [
+        2,
+        0,
+        1
+      ],
+      "bellman_q": 747.7660920000001,
+      "mc_mean": 764.1182,
+      "mc_se": 4.247703396105963,
+      "ci_low": 755.7927013436323,
+      "ci_high": 772.4436986563677,
+      "abs_err": 16.35210799999993,
+      "rel_err": 2.1867945303943963,
+      "in_ci": false
+    },
+    {
+      "state_num": 11,
+      "amount": 1499.0,
+      "category": "SOFT_DECLINE",
+      "pm": "UPI_AUTOPAY",
+      "state": [
+        0,
+        0,
+        1
+      ],
+      "bellman_q": 1447.9531474816001,
+      "mc_mean": 1458.1618,
+      "mc_se": 2.323795620248147,
+      "ci_low": 1453.6071605843138,
+      "ci_high": 1462.7164394156864,
+      "abs_err": 10.208652518399958,
+      "rel_err": 0.7050402519001179,
+      "in_ci": false
+    },
+    {
+      "state_num": 12,
+      "amount": 1499.0,
+      "category": "SOFT_DECLINE",
+      "pm": "UPI_AUTOPAY",
+      "state": [
+        1,
+        0,
+        0
+      ],
+      "bellman_q": 1304.09644784,
+      "mc_mean": 1300.3304,
+      "mc_se": 5.057808411375091,
+      "ci_low": 1290.417095513705,
+      "ci_high": 1310.2437044862952,
+      "abs_err": 3.7660478400000557,
+      "rel_err": 0.2887859901955743,
+      "in_ci": true
+    }
+  ],
+  "mean_rel_err": 1.738770575472173
+}
