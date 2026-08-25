@@ -1,0 +1,81 @@
+{
+  "dataset_hashes": {
+    "seed_42": "b1c5872bc501ce56",
+    "seed_43": "52cf2332e055502b",
+    "seed_44": "5be19fe8f6252923"
+  },
+  "validation_hash": "7e130f4a03ed4511",
+  "evaluation_hash": "73e3c59c3cf5e4e3",
+  "multi_seed_depth_sweep": {
+    "Depth 2": {
+      "depth": 2,
+      "email_recall_mean": 1.9059869036482695,
+      "email_recall_std": 2.6954725288448844,
+      "email_to_retry_mean": 97.08840037418149,
+      "er_rank_acc_mean": 54.51999300304527,
+      "oracle_agree_mean": 52.64253968253968,
+      "mean_regret_mean": 16.400857695736946,
+      "mean_regret_std": 15.21196942111819
+    },
+    "Depth 3": {
+      "depth": 3,
+      "email_recall_mean": 29.096507639538512,
+      "email_recall_std": 19.062906468307286,
+      "email_to_retry_mean": 69.89787963829124,
+      "er_rank_acc_mean": 65.1418473550716,
+      "oracle_agree_mean": 54.83111111111111,
+      "mean_regret_mean": 17.852969405224112,
+      "mean_regret_std": 15.702118574710916
+    },
+    "Depth 4": {
+      "depth": 4,
+      "email_recall_mean": 35.7018501195302,
+      "email_recall_std": 11.96408878929899,
+      "email_to_retry_mean": 62.45972352146347,
+      "er_rank_acc_mean": 69.23168666364525,
+      "oracle_agree_mean": 64.46349206349207,
+      "mean_regret_mean": 12.256128322539388,
+      "mean_regret_std": 3.8676185626789756
+    },
+    "Depth 5": {
+      "depth": 5,
+      "email_recall_mean": 47.457384887225864,
+      "email_recall_std": 13.446638960013084,
+      "email_to_retry_mean": 48.633198212244054,
+      "er_rank_acc_mean": 70.38141354387805,
+      "oracle_agree_mean": 67.80396825396826,
+      "mean_regret_mean": 16.35845012760497,
+      "mean_regret_std": 1.1777861140908628
+    },
+    "Depth 6": {
+      "depth": 6,
+      "email_recall_mean": 50.16890136160483,
+      "email_recall_std": 5.343160217445614,
+      "email_to_retry_mean": 44.912171291965485,
+      "er_rank_acc_mean": 68.62720543218121,
+      "oracle_agree_mean": 61.009047619047614,
+      "mean_regret_mean": 20.60937297000412,
+      "mean_regret_std": 2.5272120359541366
+    },
+    "Depth 7": {
+      "depth": 7,
+      "email_recall_mean": 47.47427502338635,
+      "email_recall_std": 8.169930806355474,
+      "email_to_retry_mean": 41.76021203617088,
+      "er_rank_acc_mean": 68.14278558309282,
+      "oracle_agree_mean": 58.42380952380952,
+      "mean_regret_mean": 23.50266221101256,
+      "mean_regret_std": 2.271233217761713
+    }
+  },
+  "margin_under_5k": {
+    "median": 1.3500000000003638,
+    "p95": 2.965995000000021,
+    "pct_lt5": 100.0
+  },
+  "margin_over_5k": {
+    "median": 1.3500000000058208,
+    "p95": 574.779228533338,
+    "pct_lt5": 66.66666666666666
+  }
+}

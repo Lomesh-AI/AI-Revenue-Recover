@@ -1,0 +1,58 @@
+{
+  "A0_d3_t40_lr010 [Baseline]": {
+    "email_recall": 11.141516810007818,
+    "email_to_retry": 88.0766223612197,
+    "email_to_link": 0.7818608287724784,
+    "er_rank_acc": 65.38415865099157,
+    "oracle_agree": 37.680952380952384,
+    "mean_regret": 22.13052452830732
+  },
+  "A1_d4_t40_lr010 [Depth 4]": {
+    "email_recall": 16.184519155590305,
+    "email_to_retry": 83.03362001563723,
+    "email_to_link": 0.7818608287724784,
+    "er_rank_acc": 64.546965918537,
+    "oracle_agree": 48.333333333333336,
+    "mean_regret": 29.08019974219555
+  },
+  "A2_d5_t40_lr010 [Depth 5]": {
+    "email_recall": 39.13213448006255,
+    "email_to_retry": 60.08600469116497,
+    "email_to_link": 0.7818608287724784,
+    "er_rank_acc": 66.22728892055575,
+    "oracle_agree": 59.53333333333334,
+    "mean_regret": 18.612188973216973
+  },
+  "A3_d3_t80_lr010 [Trees 80]": {
+    "email_recall": 11.141516810007818,
+    "email_to_retry": 88.0766223612197,
+    "email_to_link": 0.7818608287724784,
+    "er_rank_acc": 65.40790879942999,
+    "oracle_agree": 71.70476190476191,
+    "mean_regret": 4.5347492453736065
+  },
+  "A4_d3_t40_lr005 [LR 0.05]": {
+    "email_recall": 0.0,
+    "email_to_retry": 99.21813917122752,
+    "email_to_link": 0.7818608287724784,
+    "er_rank_acc": 63.33570834817718,
+    "oracle_agree": 36.4,
+    "mean_regret": 20.603455459552116
+  },
+  "A5_d5_t80_lr005 [Combined]": {
+    "email_recall": 43.15871774824082,
+    "email_to_retry": 54.80844409695075,
+    "email_to_link": 2.032838154808444,
+    "er_rank_acc": 68.01448759054745,
+    "oracle_agree": 67.29047619047618,
+    "mean_regret": 12.801456266943722
+  },
+  "Model C [Action-Specific]": {
+    "email_recall": 33.620015637216575,
+    "email_to_retry": 47.61532447224394,
+    "email_to_link": 18.764659890539484,
+    "er_rank_acc": 73.04951905949412,
+    "oracle_agree": 61.55238095238095,
+    "mean_regret": 15.630687631026811
+  }
+}
