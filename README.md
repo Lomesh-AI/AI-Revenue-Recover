@@ -38,11 +38,11 @@ The project aims to build an agent that can:
 
 The long-term formulation is:
 
-\[
+$$
 s_t \xrightarrow{\pi(a|s_t)} a_t
-\xrightarrow{Environment}
+\xrightarrow{\text{Environment}}
 (r_t,s_{t+1})
-\]
+$$
 
 with the objective of maximizing long-horizon net recovery.
 
@@ -151,21 +151,21 @@ This exposed the limitation of a one-step objective for a sequential recovery pr
 
 ## Phase 1 Statistical Comparison
 
-Against Simple Baseline:
+### Against Simple Baseline
 
-\[
-\Delta Net=-₹94,091/1,000\ cases
-\]
+$$
+\Delta Net = -₹94,091 / 1,000\ cases
+$$
 
-95% CI:
+**95% CI:**
 
-\[
-[-₹123,332,-₹64,850]
-\]
+$$
+[-₹123,332,\ -₹64,850]
+$$
 
-\[
-p=3.28\times10^{-7}
-\]
+$$
+p = 3.28 \times 10^{-7}
+$$
 
 The ML policy was statistically significantly worse than the Simple Baseline in Phase 1 net recovery.
 
@@ -191,16 +191,16 @@ Phase 1 raised the question:
 
 The recovery process was formulated as a finite-horizon sequential decision problem.
 
-\[
+$$
 V^*(s)=\max_a Q^*(s,a)
-\]
+$$
 
-\[
+$$
 Q^*(s,a)
 =
 r(s,a)+
 \sum_{s'}P(s'|s,a)V^*(s')
-\]
+$$
 
 subject to recovery constraints.
 
@@ -234,21 +234,21 @@ subject to recovery constraints.
 
 Sequential Oracle headroom over Simple:
 
-\[
-₹2,813,318-₹2,722,365
+$$
+₹2,813,318 - ₹2,722,365
 =
-oxed{₹90,952/1,000}
-\]
+\boxed{₹90,952 / 1,000}
+$$
 
-95% CI:
+**95% CI:**
 
-\[
-[₹66,484,₹115,420]
-\]
+$$
+[₹66,484,\ ₹115,420]
+$$
 
-\[
-p=2.21\times10^{-8}
-\]
+$$
+p = 2.21 \times 10^{-8}
+$$
 
 ### Phase 2 conclusion
 
@@ -264,9 +264,9 @@ The Sequential Oracle was used as a teacher for a learned Q-policy.
 
 The XGBoost model approximated:
 
-\[
+$$
 Q^*(s,a)
-\]
+$$
 
 and was evaluated for:
 
@@ -338,9 +338,9 @@ The large Oracle → XGBoost channel mismatch became a major Phase 3 diagnostic 
 
 Boundary states were defined as:
 
-\[
-|Q^*_{EMAIL}-Q^*_{RETRY}|<₹5
-\]
+$$
+|Q^*_{EMAIL} - Q^*_{RETRY}| < ₹5
+$$
 
 Feature-level PSI values were very small:
 
@@ -375,15 +375,15 @@ The hybrid objective improved offline regret, but this did not produce superior 
 
 A major finding:
 
-\[
+$$
 6.9\%
-\]
+$$
 
 of Oracle Email states were associated with debt ≥ ₹10,000, but these states accounted for approximately:
 
-\[
+$$
 72.9\%
-\]
+$$
 
 of observed economic loss.
 
@@ -437,37 +437,37 @@ Correct ordering:
 
 After fixing:
 
-\[
+$$
 Q^*_{Bellman}=₹962.49
-\]
+$$
 
-\[
+$$
 Q_{MC,10k}=₹976.03
-\]
+$$
 
 Difference:
 
-\[
+$$
 ₹13.54
-\]
+$$
 
 Relative error:
 
-\[
+$$
 1.41\%
-\]
+$$
 
 Final representative-state mean relative error was approximately:
 
-\[
+$$
 oxed{1.74\%}
-\]
+$$
 
 against a predefined numerical tolerance of:
 
-\[
+$$
 <5\%
-\]
+$$
 
 The correct interpretation is:
 
@@ -487,7 +487,7 @@ This is empirical validation, not a mathematical proof of exact equality.
 
 Current ranking:
 
-\[
+$$
 oxed{
 Sequential\ Oracle
 >
@@ -495,7 +495,7 @@ Simple\ Baseline
 >
 XGBoost
 }
-\]
+$$
 
 for net recovered revenue.
 
@@ -505,27 +505,27 @@ for net recovered revenue.
 
 TOST comparison between XGBoost A1 and Simple Baseline:
 
-\[
+$$
 \Delta Net=-₹14,656.93
-\]
+$$
 
 90% CI:
 
-\[
+$$
 [-₹30,458.98,+₹1,145.11]
-\]
+$$
 
 Equivalence margin:
 
-\[
+$$
 \pm₹11,272.82
-\]
+$$
 
 Verdict:
 
-\[
+$$
 oxed{Equivalence\ Inconclusive}
-\]
+$$
 
 Therefore the project does not claim that XGBoost is economically equivalent to the Simple Baseline.
 
@@ -539,9 +539,9 @@ Therefore the project does not claim that XGBoost is economically equivalent to 
 
 **Answer:** No.
 
-\[
+$$
 ML < Simple
-\]
+$$
 
 The ML policy reduced cost but lost net revenue.
 
@@ -553,21 +553,21 @@ The ML policy reduced cost but lost net revenue.
 
 **Answer:** Yes.
 
-\[
+$$
 Sequential\ Oracle > Simple
-\]
+$$
 
 with:
 
-\[
+$$
 +₹90,952/1,000
-\]
+$$
 
 net headroom and:
 
-\[
+$$
 p=2.21	imes10^{-8}
-\]
+$$
 
 ---
 
@@ -577,9 +577,9 @@ p=2.21	imes10^{-8}
 
 **Answer:** Not yet.
 
-\[
+$$
 XGBoost < Simple < Sequential\ Oracle
-\]
+$$
 
 The Oracle → XGBoost gap was extensively audited.
 
@@ -625,12 +625,12 @@ The project is **not claiming that the current ML agent beats the baseline**.
 
 The defensible conclusion is:
 
-\[
+$$
 oxed{
 There\ is\ real\ sequential\ revenue\ headroom,
 but\ the\ current\ learned\ policy\ does\ not\ capture\ enough\ of\ it.
 }
-\]
+$$
 
 The Sequential Oracle is currently an **upper-bound / teacher benchmark**.
 
@@ -642,9 +642,9 @@ The XGBoost policy is a **learned sequential-policy baseline**, not the final pr
 
 The environment naturally produces:
 
-\[
+$$
 (s_t,a_t,r_t,s_{t+1})
-\]
+$$
 
 with:
 
